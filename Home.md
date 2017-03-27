@@ -1,0 +1,1 @@
+Don't use this put the documentation in the doc folder or generate it from src or tests
